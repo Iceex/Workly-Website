@@ -75,5 +75,10 @@
 
 <script src="assets/js/main.js"></script>
 <script src="assets/js/skeleton.js" defer></script>
+<script
+  src="https://auden-saas.vercel.app/widget.js"
+  data-chatbot-id="ten_7940633c"
+  defer
+></script>
 </body>
 </html>
