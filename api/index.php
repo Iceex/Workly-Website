@@ -29,7 +29,7 @@ $featuredList = array_filter($virtualAssistants, function($v) {
         <span>Your next hire doesn't need another desk</span>
       </div>
       <h1 class="hero-title">
-        Dedicated Bilingual VAs Trained on <span class="gradient-text">Your CRM & Industry Tools — Working US Hours.</span>
+        Dedicated Bilingual VAs Trained on Your CRM & Industry Tools <span class="gradient-text">— Working US Hours.</span>
       </h1>
       <p class="hero-subtext">
         Skip the 60-day hiring cycle and payroll taxes. Hire pre-vetted English/Spanish specialists in Salesforce, GoHighLevel, Filevine, and Healthcare Ops starting at $12/hr-matched in 48 hours with a 14-day free replacement guarantee.
@@ -219,7 +219,7 @@ $featuredList = array_filter($virtualAssistants, function($v) {
     <div class="steps-grid">
       <div class="step-card">
         <span class="step-num">01.</span>
-        <h3>30-Min Discovery Session</h3>
+        <h3>15-Min Discovery Session</h3>
         <p>Book a calendar consultation below. We dissect your operational bottlenecks, required software stack, and ideal timezone.</p>
       </div>
 
