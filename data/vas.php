@@ -351,7 +351,7 @@ $virtualAssistants = [
                 'comment' => 'Great experience working with Pedro. He understands lead generation, appointment setting, and CRM management. His ability to communicate in both English and Spanish makes him particularly versatile.'
             ]
         ],
-        'featured' => false
+        'featured' => true
     ],
 
     // [
@@ -517,7 +517,7 @@ $virtualAssistants = [
                 'comment' => 'Luisana is the backbone of our 40-deal-per-year production. Not a single deadline has slipped since she joined us.'
             ]
         ],
-        'featured' => false
+        'featured' => true
     ],
 
     [
