@@ -242,7 +242,7 @@ $featuredList = array_filter($virtualAssistants, function($v) {
 <section id="calendly-section" class="calendly-section">
   <div class="site-container">
     <div class="calendly-header text-center">
-      <span class="badge-calendly">Free 30-Minute Consultation</span>
+      <span class="badge-calendly">Free 15-Minute Consultation</span>
       <h2 class="calendly-title">Schedule Your Discovery Meeting</h2>
       <p class="calendly-subtitle">
         Select a convenient time slot below on Calendly. We will prepare candidate matches and present customized staffing options.
