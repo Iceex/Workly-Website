@@ -47,7 +47,7 @@ require_once dirname(__DIR__) . '/includes/header.php';
     <div class="profile-main-content">
 
 
-      <div class="video-container-card">
+      <!-- <div class="video-container-card">
         <div class="video-card-header">
           <div class="video-status">
             <span class="pulse-indicator"></span>
@@ -59,23 +59,23 @@ require_once dirname(__DIR__) . '/includes/header.php';
         </div>
 
 
-<div class="video-screen-viewport" id="videoViewport">
-  <button class="video-play-btn" id="playVideoBtn" aria-label="Play video preview"></button>
-  <div class="media-loader is-loading">
-    <div class="skeleton-placeholder"></div>  
-  <video controlsList="nodownload" preload="metadata" poster="<?= htmlspecialchars($selectedVa['avatar'], ENT_QUOTES, 'UTF-8') ?>" class="media-content">
-        <source
-            src="<?= htmlspecialchars($selectedVa['videoInfo']['videoUrl'], ENT_QUOTES, 'UTF-8') ?>"
-            type="video/mp4">
-    </video>
-      </div>
-          <div class="video-overlay-scrim">
-            <div class="video-top-details">
-              <span><?= htmlspecialchars($selectedVa['videoInfo']['title'], ENT_QUOTES, 'UTF-8') ?></span>
-              <span class="duration-badge"><?= htmlspecialchars($selectedVa['videoInfo']['duration'], ENT_QUOTES, 'UTF-8') ?></span>
-            </div>
-          </div>
-</div>
+        <div class="video-screen-viewport" id="videoViewport">
+          <button class="video-play-btn" id="playVideoBtn" aria-label="Play video preview"></button>
+          <div class="media-loader is-loading">
+            <div class="skeleton-placeholder"></div>  
+          <video controlsList="nodownload" preload="metadata" poster="<?= htmlspecialchars($selectedVa['avatar'], ENT_QUOTES, 'UTF-8') ?>" class="media-content">
+                <source
+                    src="<?= htmlspecialchars($selectedVa['videoInfo']['videoUrl'], ENT_QUOTES, 'UTF-8') ?>"
+                    type="video/mp4">
+            </video>
+              </div>
+                  <div class="video-overlay-scrim">
+                    <div class="video-top-details">
+                      <span><?= htmlspecialchars($selectedVa['videoInfo']['title'], ENT_QUOTES, 'UTF-8') ?></span>
+                      <span class="duration-badge"><?= htmlspecialchars($selectedVa['videoInfo']['duration'], ENT_QUOTES, 'UTF-8') ?></span>
+                    </div>
+                  </div>
+        </div>
         
 
         <div class="video-topics-strip">
@@ -86,7 +86,7 @@ require_once dirname(__DIR__) . '/includes/header.php';
             <?php endforeach; ?>
           </div>
         </div>
-      </div>
+      </div> -->
 
 
       <div class="profile-details-card">

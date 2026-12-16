@@ -29,10 +29,10 @@ $featuredList = array_filter($virtualAssistants, function($v) {
         <span>Your next hire doesn't need another desk</span>
       </div>
       <h1 class="hero-title">
-        Scale Your Business With Dedicated <span class="gradient-text">Bilingual Virtual Assistants</span>
+        Dedicated Bilingual VAs Trained on <span class="gradient-text">Your CRM & Industry Tools — Working US Hours.</span>
       </h1>
       <p class="hero-subtext">
-        Hire handpicked, English-fluent professionals trained across IT, Marketing, Legal, Healthcare, Insurance, and Operations. Reclaim 20+ executive hours a week while reducing staffing overhead by up to 70%.
+        Skip the 60-day hiring cycle and payroll taxes. Hire pre-vetted English/Spanish specialists in Salesforce, GoHighLevel, Filevine, and Healthcare Ops starting at $12/hr-matched in 48 hours with a 14-day free replacement guarantee.
       </p>
 
       <div class="hero-actions">

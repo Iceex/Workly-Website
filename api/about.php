@@ -61,7 +61,7 @@ require_once dirname(__DIR__) . '/includes/header.php';
       <span class="pillar-icon"><svg viewBox="0 0 30 30" version="1.1" id="svg_person" inkscape:version="0.92.4 (f8dce91, 2019-08-02)" sodipodi:docname="person.svg" fill=""><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <defs id="defs816"></defs> <sodipodi:namedview id="base" pagecolor="" bordercolor="" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="17.833333" inkscape:cx="2.4356847" inkscape:cy="11.625055" inkscape:document-units="px" inkscape:current-layer="layer1" showgrid="true" units="px" inkscape:window-width="1366" inkscape:window-height="713" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" showguides="false" inkscape:snap-global="false"> <inkscape:grid type="xygrid" id="grid816"></inkscape:grid> </sodipodi:namedview> <metadata id="metadata819"> <rdf:rdf> <cc:work rdf:about=""> <dc:format>image/svg+xml</dc:format> <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type> <dc:title></dc:title> </cc:work> </rdf:rdf> </metadata> <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1" transform="translate(0,-289.0625)"> <path style="opacity:0.91000001;fill:;fill-opacity:1;stroke:none;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 14.943359 6 A 4 4 0 0 0 10.943359 10 A 4 4 0 0 0 14.943359 14 A 4 4 0 0 0 18.943359 10 A 4 4 0 0 0 14.943359 6 z M 18.521484 14.830078 L 15.029297 20.292969 L 11.490234 14.833984 C 8.2526176 16.20788 6.1119424 19.341841 6.0097656 22.857422 C 8.1995476 25.360769 11.410243 26.949219 15 26.949219 C 18.588245 26.949219 21.798556 25.362843 23.988281 22.861328 C 23.891511 19.34613 21.75627 16.209259 18.521484 14.830078 z " transform="translate(0,289.0625)" id="path852"></path> </g> </g></svg=></span>
       <h3>Save Up to 70% in Overhead</h3>
       <p>
-        Domestic hiring incurs agency recruiter fees, payroll taxes, physical office space, and benefits. Workly delivers seasoned talent at a predictable, fraction-of-the-cost flat hourly rate starting at $15/hour.
+        Domestic hiring incurs agency recruiter fees, payroll taxes, physical office space, and benefits. Workly delivers seasoned talent at a predictable, fraction-of-the-cost flat hourly rate starting at $12/hour.
       </p>
     </div>
     <div class="pillar-card">
@@ -75,10 +75,10 @@ require_once dirname(__DIR__) . '/includes/header.php';
 
   <div class="about-vetting-section">
     <div class="section-header text-center">
-      <span class="section-kicker">Strict Quality Control</span>
-      <h2 class="section-title">Only the Top 1% Are Accepted to Workly</h2>
+      <span class="section-kicker">3-STEP CANDIDATE SCREENING</span>
+      <h2 class="section-title">We Filter Out the Noise Before You Ever Interview</h2>
       <p class="section-subtitle">
-        Out of more than 1,500 monthly applicants, only 15–20 candidates pass our four-stage evaluation battery.
+        Every specialist is tested on spoken English clarity, real workflow execution, and home-office readiness so you skip weeks of screening and only meet people ready to contribute from day one.
       </p>
     </div>
 
